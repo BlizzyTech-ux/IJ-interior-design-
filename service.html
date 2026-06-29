@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Document</title>
+    </head>
+    <style>
+        body {
+            font-family:Arial, Helvetica, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f9f9f9;
+        }
+        header{
+            background-color: #333;
+            color:white ;
+            text-align: center;
+            padding: 80px 20px;
+        }
+        header h1{
+            font-size: 3em;
+            margin: 0;
+        }
+        header p{
+            font-size: 1.2em;
+            margin: 10px 0;
+        }
+        .subheading{
+            font-size: 1.5em;
+            font-weight: lighter;
+            color:#ccc ;
+        }
+        @media(max-width: 768px) {
+            header {
+                padding: 60px 20px;
+            }
+            header h1 {
+                font-size: 2.5em;
+            }
+
+        }
+        .services {
+            display:flex;
+            flex-direction:column;
+            align-items:center;
+            margin: 20px;
+            padding:20px;
+            border: 1px solid #ccc;
+            border-radius: 10px;
+        
+        }
+     .services img {
+        width: 100%;
+        max-width: 400px;
+        height: auto;  
+     }
+     .services h3 {
+        margin: 10px 0;
+        font-size: 1.5em;
+        font-weight: bold;
+        
+     }
+     .services p {
+        text-align: center;
+        font-size: 1em;
+        color: #333;
+     }
+     .services:hover{
+        box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+        transform: translateY(-5px);
+
+     }
+
+    </style>
+    <body>
+        <header>
+            <h1>Transform Your Space</h1>
+            <p>Discover our range of interior design services to elevate your living experience.</p>
+            <p class="subheading">We specialize in creating beautiful and functional spaces that reflect your unique style.</p>
+        </header>       
+         <section class="services">
+            <img src="living room.jpg" alt="Living Room">
+            <h3>Living Room Design</h3>
+            <p>Transform your living space with our expert interior design services.</p>
+        </section>
+
+        <section class="services">
+            <img src="bedroom.jpg" alt="Bedroom">
+            <h3>Bedroom Design</h3>
+            <p>Create a peaceful retreat with our personalized bedroom design solutions.</p>
+        </section>
+
+        <section class="services">
+            <img src="kitchen.jpg" alt="Kitchen">
+            <h3>Kitchen Design</h3>
+            <p>Design a functional and stylish kitchen with our expert design services.</p>
+        </section>
+
+        <section class="services">
+            <img src="bathroom.jpg" alt="Bathroom">
+            <h3>Bathroom Design</h3>
+            <p>Create a luxurious spa-like experience with our expert bathroom design services.</p>
+        </section>
+    </body>
+</html>
